@@ -1,0 +1,102 @@
+# GitHub AI Tools Registry
+
+Updated: 2026-11-04
+
+Purpose: A persistent catalog of GitHub projects to consider for future work. Cataloged **does not** mean installed or connected to ChatGPT. Check documentation, compatibility, licensing, and security before using or executing any tool.
+
+## Previously cataloged
+
+| Repository | Classification | Potential use | Status |
+|---|---|---|---|
+| https://github.com/openclaw/openclaw | Standalone AI agent platform | Agent orchestration and workflow automation | Cataloged; not installed |
+| https://github.com/public-apis/public-apis | Curated API directory | Discover public APIs and integration ideas | Cataloged; no installation needed |
+| https://github.com/harry0703/MoneyPrinterTurbo | AI video generation application | Generate short videos using automated workflows | Cataloged; not installed |
+| https://github.com/career-ops-hq/career-ops | Job-search AI agent / CLI integration | Job discovery, CV matching, application support | Cataloged; not installed |
+
+## Added on 2026-11-04
+
+| Repository | Classification | Potential use | Integration / considerations | Status |
+|---|---|---|---|---|
+| https://github.com/colmap/colmap | 3D reconstruction software; desktop/CLI | Structure-from-Motion and multi-view stereo; reconstruct camera poses and geometry from photographs | Local software; computer-vision pipeline; not an agent skill or ChatGPT plugin | Cataloged; not installed |
+| https://github.com/playcanvas/supersplat | Web-based 3D Gaussian splat editor | Inspect, clean, edit, optimize and export Gaussian-splat scenes | Browser app or self-hosted project; not an agent skill | Cataloged; not installed |
+| https://github.com/ArthurBrussee/brush | 3D Gaussian-splat reconstruction engine, CLI and viewer | Train and view 3D splats from COLMAP or Nerfstudio input; useful alongside COLMAP and SuperSplat | Rust/WebGPU-based; CLI and web viewer; not a native ChatGPT skill | Cataloged; not installed |
+| https://github.com/every-app/open-seo | SEO application + MCP server + agent skills | Keywords, rankings, competitors, links, site audits, AI search visibility | Hosted MCP at https://app.openseo.so/mcp; authentication and possible API/data costs; compatible MCP client needed | Cataloged; MCP/skill available upstream, not connected |
+| https://github.com/debpalash/VoiceStudio | Local AI audio application | Speech generation, voice design and cloning (with consent), dubbing, dictation, transcription, audiobooks | Local Python application; model downloads and hardware requirements; do not use others' voices without permission | Cataloged; not installed |
+| https://github.com/wide-trace/open-higgsfield | AI image/video generation studio | Consolidated prompting, model-specific settings and generation gallery | Standalone web application; check model providers, credentials and fees; not native ChatGPT plugin | Cataloged; not installed |
+| https://github.com/heygen-com/hyperframes | HTML-to-video framework / CLI, agent-oriented tools | Programmatic motion graphics, website-like compositions rendered to video | TypeScript/HTML rendering; agent and MCP integrations reported upstream; local runtime and rendering dependencies | Cataloged; not installed |
+| https://github.com/hypit-ai/hypit | AI video automation framework with agent skills/plugins | Generate variants, adapt video formats and batch video workflows | TypeScript app/framework; `.claude/skills` and plugin system; use only authorized footage, likenesses and voices | Cataloged; not installed |
+| https://github.com/gosom/google-maps-scraper | Go scraper + CLI + REST API + agent skill | Lead research and structured geographic business datasets | Upstream skill: `npx skills add gosom/google-maps-scraper`; Docker/Node.js required for agent workflow. Respect site terms, rate limits, and privacy law | Cataloged; skill available upstream, not installed |
+| https://github.com/morluto/rea | Reverse-engineering agent tool + MCP + skill | Analyze application behavior and binary software where authorized | Upstream `rea-agents` setup for MCP; agent skill alone is not the full engine. Use only for authorized research; validate security | Cataloged; not installed |
+| https://github.com/calesthio/OpenMontage | Agentic video-production framework + extensive skill library | End-to-end AI video pipelines, editing, visual assets, audio, publishing preparations | Python and numerous skills under `.agents/skills`; providers and API credentials may be required; inspect licenses | Cataloged; skills available upstream, not installed |
+| https://github.com/yihui-dev/awesome-opus5-5-videos | Creative prompt/example collection (not a plugin/skill) | Visual inspiration and reference prompts for coded animations, explainers and motion graphics | Browse directly; creator rights and prompt provenance matter; no executable installation needed | Cataloged; reference only |
+
+## Project routing guidance
+
+- **3D capture and interactive scenes:** COLMAP → Brush → SuperSplat when formats and desired output fit.
+- **SEO and audience growth:** OpenSEO for keyword and site analysis; supplement with approved APIs.
+- **Speech/voice workflows:** VoiceStudio for locally processed voice and transcription tasks.
+- **AI content & video:** MoneyPrinterTurbo for quick short videos; Open Higgsfield for generation studio; Hyperframes for HTML motion rendering; Hypit for variant-heavy adaptation; OpenMontage for agent-led multi-stage production; Opus 5.5 videos for visual inspiration.
+- **Business data:** Google Maps Scraper for appropriate business intelligence, subject to legal and platform constraints.
+- **Software analysis:** REA for authorized reverse-engineering, not for bypassing protections.
+- **General agents:** OpenClaw for orchestration; Career Ops for applicant-in-control job workflows.
+
+## Registry rules
+
+For each repository: verify its current description and interfaces; classify as ChatGPT plugin, agent skill, MCP server, AI agent, API, library, standalone application, or reference; record usefulness, setup prerequisites, license/security/privacy considerations, and status. Never equate a GitHub repository with an installed ChatGPT plugin. Ask before installing third-party code, connecting accounts, spending money, or performing actions on external services.
+
+Excluded by user: https://github.com/codecrafters-io/build-your-own-x (software engineering education).
+
+This registry is stored in ChatGPT Library at `/GitHub AI Tools Registry/github_ai_tools_registry.md`. Explicitly consult it at project kickoff when selecting external tooling.
+
+## Added batch 2 — 2026-11-04
+
+| Repository | Classification | Potential use | Integration / considerations | Status |
+|---|---|---|---|---|
+| https://github.com/ethanplusai/harvey | Autonomous outbound sales agent, CLI + local dashboard with internal skill library | Research leads, personalize sales outreach, handle responses, schedule meetings | Python; Claude Code or Codex subscription-based CLI; mailbox integration; approval gates and legal/anti-spam/privacy compliance crucial | Cataloged; not installed |
+| https://github.com/wheresryan22/anatomy | Installable Agent Skill for interactive explanatory diagrams | Build polished interactive SVG/WebGL isometric illustrations explaining machines and abstract processes | Agent Skills-compatible; Node.js 20.10+; upstream installation `npx skills add wheresryan22/anatomy`; supported for Codex, Claude Code, etc.; not installed here | Cataloged; skill upstream, not installed |
+| https://github.com/net-merge/net-merge | Standalone network load-balancing utility (non-AI) | Distribute independent network connections over Wi-Fi, tethering and wired links to improve aggregate throughput | OS-level Windows/macOS/Linux/Android utility; not true link bonding for a single connection; installs networking components requiring careful review | Cataloged; not installed |
+| https://github.com/DietrichGebert/ponytail | AI coding behavior skill / Claude plugin | Encourage minimal implementations, reduce code complexity, preserve tests | Agent skills/Claude Code plugin integrations; review prompt rules before use; no automatic benefit claimed | Cataloged; skill upstream, not installed |
+| https://github.com/unclecode/crawl4ai | Open-source web crawler, Python library + hosted extraction/search API + MCP | Crawl sites, extract structured data/Markdown for research and RAG pipelines | Self-host or hosted service; Python/Playwright requirements; API credentials for hosted use, privacy/robots/terms compliance | Cataloged; not installed or connected |
+| https://github.com/farion1231/cc-switch | Cross-platform desktop CLI provider, MCP and skill manager | Manage configurations for Codex, Claude Code, OpenCode and other developer agents | Rust/Tauri desktop tool; handles provider credentials; not a native ChatGPT plugin; exercise care with account secrets | Cataloged; not installed |
+| https://github.com/DavidHDev/react-bits | Open-source React/Next.js UI component library | Reuse animations, effects and interactive components in frontend projects | Source/code integration into compatible React web apps; not an AI agent skill or ChatGPT plugin | Cataloged; not installed |
+| https://github.com/abi/screenshot-to-code | Screenshot-to-HTML/Tailwind/React/Vue application | Turn a visual design screenshot into an editable prototype | Python-based full-stack application; AI model access or API keys may be required; check accuracy and rights of screenshots | Cataloged; not installed |
+| https://github.com/multica-ai/andrej-karpathy-skills | AI coding instruction/reference file (CLAUDE.md) | Apply clear coding principles and avoid common LLM coding mistakes | Primarily coding guidance, not a standalone engine; do not present as endorsed by Andrej Karpathy; review instructions for applicability | Cataloged; reference/agent instructions, not installed |
+| https://github.com/latent-spaces/brag | Agent skill/CLI launch-video generator | Automatically generate short shareable video previews of completed software projects | Python; mentions Claude Code and Hyperframes; evaluate media/asset requirements and generated claims | Cataloged; skill upstream, not installed |
+| https://github.com/ai-job-search-dev/ai-job-search | Claude Code-powered AI job application framework | Rank openings, tailor CVs, draft cover letters, interview preparation and track applications | Python-based local workflow; initial job-board skill coverage includes Danish portals; adapt sources to Germany; human review before applications | Cataloged; not installed |
+| https://github.com/blader/humanizer | Agent Skill for natural-language editing; Claude plugin option | Make drafts less formulaic, more concise and natural while preserving meaning | Codex/Claude agents can install skill; not a guarantee against AI detection; use ethically, especially for academic authorship | Cataloged; skill upstream, not installed |
+| https://github.com/affaan-m/ECC | Agent harness configuration and skills + Claude Code plugin/GitHub App | Developer workflow, research, memory and security-oriented agent practices | Integrates with multiple coding agents; complex hooks and permissions; review code and exact package provenance before installation | Cataloged; skills/plugin upstream, not installed |
+| https://github.com/ruvnet/ruflo | Multi-agent orchestration framework, MCP server + Claude/Codex integrations | Coordinate agent swarms, automate multi-step work and connect RAG/memory | Node/npm and separate MCP runtime; broad tool privileges, so scope permissions and evaluate safety; possible listed ChatGPT plugin is not automatically connected | Cataloged; MCP/plugin upstream, not installed |
+
+### Additional routing guidance
+- **Lead generation & outreach:** Harvey for user-approved outreach; combine with vetted public-business data sources where lawful.
+- **Research crawling:** Crawl4AI for site extraction and structured information; favor official APIs where available.
+- **Frontend:** React Bits for animations and screenshot-to-code for prototyping; Anatomy for interactive technical explainers.
+- **AI coding quality:** Ponytail, Karpathy-derived instructions, and ECC as optional approaches; validate changes against tests and requirements.
+- **AI agent configuration:** CC Switch for local provider management; Ruflo for coordinated agent runtimes.
+- **Career:** AI Job Search alongside Career Ops; note geographic job-board support differences.
+- **Launch media:** Brag with Hyperframes for product demo videos.
+- **Writing:** Humanizer as a style guide/skill when natural wording is requested.
+- **Networking:** Net Merge only for a specific multiconnection networking requirement; not a general AI skill.
+
+
+## Operational decision framework
+For a new project, first identify deliverables, available environments, privacy requirements,
+budget, and the user's authorization. Search this registry for relevant capabilities.
+Prefer tools already available in the execution environment. Prefer official APIs over scraping,
+and simpler, well-maintained tools over complex agent frameworks when they meet the need.
+Check documentation and compatibility before proposing installation. Record each tool's
+status as cataloged, evaluated, approved, installed, connected, or tested—never infer a status.
+
+## Selection checklist
+1. Match the task to one or more relevant tools and explain the expected benefit.
+2. Confirm whether the current assistant/Codex runtime can actually access the tool.
+3. Check maintenance, license, dependencies, platform support, costs, and data handling.
+4. Assess least-privilege permissions, secret exposure, prompt injection, and external actions.
+5. Obtain explicit approval before installing third-party code, connecting accounts,
+   running external workflows, publishing, messaging, or spending money.
+6. Test in a restricted environment before relying on the tool in production.
+7. Update the registry after verified changes; do not invent successful installations.
+
+## Status at initialization
+All 30 tools are cataloged references. No third-party tool has been installed
+or connected as part of this registry creation.
