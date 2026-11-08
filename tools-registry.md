@@ -98,8 +98,8 @@ status as cataloged, evaluated, approved, installed, connected, or tested—neve
 7. Update the registry after verified changes; do not invent successful installations.
 
 ## Status at initialization
-All 30 tools are cataloged references. No third-party tool has been installed
-or connected as part of this registry creation.
+All 35 tools are cataloged references as of 2026-11-08. No third-party tool has been installed
+or connected as part of this registry maintenance.
 
 
 ## Added batch 3 — 2026-11-08
