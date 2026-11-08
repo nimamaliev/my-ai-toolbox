@@ -29,6 +29,11 @@ Before designing or implementing a project, read `tools-registry.md` and
 - Agent orchestration: OpenClaw or Ruflo only when justified by complexity.
 - Outreach: Harvey only with user-approved recipients, messaging, and legal checks.
 - Reverse engineering: REA only for authorized analysis.
+- Mobile app UI: Appllama Skills for Expo/React Native; Paywall Gallery for monetization research.
+- Product alternatives: Replica Skill for studying public functionality and building original implementations.
+- Video discovery and subtitles: yt-dlp MCP for authorized metadata and transcript workflows.
+- Generative media: also consider Open Generative AI, accounting for model-provider costs.
+- Reusable skill router: `.agents/skills/toolbox-router/SKILL.md` chooses from the registry but does not install third-party software.
 
 ## Portability
 Codex reads `AGENTS.md` only when it is in the relevant working directory or an
