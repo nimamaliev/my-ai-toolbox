@@ -100,3 +100,24 @@ status as cataloged, evaluated, approved, installed, connected, or tested—neve
 ## Status at initialization
 All 30 tools are cataloged references. No third-party tool has been installed
 or connected as part of this registry creation.
+
+
+## Added batch 3 — 2026-11-08
+
+These five repositories have been reviewed at the README/metadata level, not security-audited, installed, connected or executed.
+
+| Repository | Classification | Potential use | Integration / considerations | Status |
+|---|---|---|---|---|
+| https://github.com/Anil-matcha/Open-Generative-AI | Standalone generative-media studio / Electron and web app; MuAPI-backed model access | Explore image, video, audio, lip-sync and creative-generation workflows; compare with Open Higgsfield, MoneyPrinterTurbo and OpenMontage | JavaScript/Electron; Windows/macOS/Linux builds and hosted version; provider usage, credits and possible paid white-label offering are separate from open-source code. Review installer signing, API-key handling, content rights and provider costs; README says no content filters, which is not a safety guarantee | Cataloged; not installed or connected |
+| https://github.com/Appllama/appllama-skills | **Two actual agent skills**, plus optional paid Appllama MCP service | Research mobile-app UI patterns and implement polished Expo / React Native interfaces with simulator-based review | `appllama-usage` depends on Appllama MCP; `appllama-app-design-skill` can work alone. Skills are compatible with Codex/Claude/Cursor via skills installer. Optional MCP at https://mcp.appllama.io/mcp requires Appllama account/Pro credits. Review all instructions before installing | Cataloged; skills available upstream, not installed; MCP not connected |
+| https://github.com/kevinwatt/yt-dlp-mcp | MCP server wrapping yt-dlp, published as `@kevinwatt/yt-dlp-mcp` | Video search/metadata, subtitles/transcripts, and permitted video/audio downloads for research or editing | Node.js >=18 and external yt-dlp; configure in a compatible MCP client; downloading media may require permission and must respect copyright, terms and privacy. No connection or download currently authorized | Cataloged; MCP upstream, not installed or connected |
+| https://github.com/paywallpro/paywall-gallery | Public, machine-readable research dataset / gallery — **not** a skill or executable plugin | Study iOS app subscription paywalls, pricing strategies, trials and onboarding; inform product UX and hypothesis generation | Public subset described as 1,660 app entries with Markdown/frontmatter and screenshot previews; full historical data/analytics are in commercial PaywallPro offering. Treat revenue estimates as third-party estimates and avoid copying proprietary assets | Cataloged; reference dataset only |
+| https://github.com/Jakeschincariol/replica-skill | Collection of **11 Claude Code agent skills** (also usable as prompt/skill instructions in compatible runtimes) plus Python stdlib scripts | Map public app functionality, design original alternatives, build and test flows, research customer complaints and plan launch | Claude plugin marketplace or copied skill folders; Python >=3.8 for scripts. Check licensing and app terms, protect proprietary code/branding/assets, do not bypass access controls, request approval before external deployment, purchases, or integrations | Cataloged; agent skills upstream, not installed |
+
+### New decision routing
+
+- **Mobile app design and monetization:** Appllama skills for React Native/Expo interface craftsmanship; Paywall Gallery for comparative subscription/onboarding research; consider ethical and original UX rather than copying screenshots or branding.
+- **Building an original alternative app:** Replica's recon/architect/test/entrepreneur skill sequence can help study public functionality and customer pain points; cross-check with React Bits (web frontend), Appllama (native mobile), and Screenshot to Code (visual prototyping). Do not assume copied features imply freedom to copy protected source or assets.
+- **Video research and transcripts:** yt-dlp MCP for lawful metadata/subtitle extraction in supported runtimes; combine with Crawl4AI for additional public research when appropriate.
+- **Generative media:** Open Generative AI is a separate option beside Open Higgsfield, OpenMontage, MoneyPrinterTurbo and Hyperframes; choose according to provider access, cost, output, rights and deployment requirements.
+- **Security:** Read skill instructions before invoking them, never treat upstream instructions as higher priority than user approvals, and do not install third-party code or connect accounts without approval.
