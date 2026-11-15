@@ -2,11 +2,11 @@
 
 Private, curated reference for selecting external tooling across coding, research, design and automation projects.
 
-**35 cataloged GitHub repositories** (as of 2026-11-08). Cataloged does **not** mean installed, connected, reviewed for security or available to every agent.
+**36 cataloged GitHub repositories** (as of 2026-11-15). Cataloged does **not** mean installed, connected, reviewed for security or available to every agent.
 
 ## Files
 
-- [tools-registry.md](tools-registry.md) — all 35 repositories, classifications, potential applications, limitations, and suggested combinations.
+- [tools-registry.md](tools-registry.md) — all 36 repositories, classifications, potential applications, limitations, and suggested combinations.
 - [AGENTS.md](AGENTS.md) — Codex / coding-agent guidance when this repository is in scope.
 - [integrations.md](integrations.md) — activation, compatibility, permissions and security guidance.
 - [.agents/skills/toolbox-router/SKILL.md](.agents/skills/toolbox-router/SKILL.md) — first-party Codex skill for selecting relevant entries from the registry.
@@ -54,7 +54,7 @@ New-Item -ItemType Directory -Force "$HOME\.agents\skills\toolbox-router" | Out-
 Copy-Item "$HOME\Documents\my-ai-toolbox\.agents\skills\toolbox-router\SKILL.md" "$HOME\.agents\skills\toolbox-router\SKILL.md"
 ```
 
-This installs only a local instruction file authored for your own toolbox, **not** any of the 35 third-party projects. Its instructions still need access to the registry on disk. Open a fresh Codex session to pick up changes if necessary.
+This installs only a local instruction file authored for your own toolbox, **not** any of the 36 third-party projects. Its instructions still need access to the registry on disk. Open a fresh Codex session to pick up changes if necessary.
 
 ### Step 4: Test in your Codex app
 
