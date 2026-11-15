@@ -134,3 +134,16 @@ These five repositories have been reviewed at the README/metadata level, not sec
 - **Repurposing long-form footage:** Consider OpenShorts for automated highlight selection, 9:16 reframing and captioned exports, alongside existing video tools. Inspect source footage rights and verify generated crops/captions manually.
 - **Original cinematic narrative Reels (including Medieval Airport):** Use OpenShorts selectively for post-production, subtitles or distribution only when those features genuinely fit. Its long-video-to-short clipping is not a substitute for shot continuity, image-to-video generation or timeline editing. Keep creative approvals and publishing human-controlled.
 - **Agent automation:** OpenShorts exposes an MCP endpoint/API upstream, but registry listing alone gives Codex no live access. Require explicit approval before connecting, running Docker, uploading videos, adding API keys, spending credits or publishing.
+
+
+## Added batch 5 — 2026-11-15
+
+| Repository | Classification | Potential use | Integration / considerations | Status |
+|---|---|---|---|---|
+| https://github.com/mromidev/claude-animated-shorts | **Actual Claude Code agent skill** (`SKILL.md`, `cartoon-3d-short`) with reusable Remotion/three.js templates, scripts and style references; not an MCP server or ChatGPT plugin | Produce scripted 55–70-second vertical illustrated story shorts (2D ink-outlined cartoon characters inside a colorful 3D scene), with camera moves, narration, original sound and frame-by-frame QA | Upstream setup targets `~/.claude/skills/cartoon-3d-short/`; adapting skill instructions for Codex is possible after review, but Claude-specific orchestration/verifier directives will require changes. Requires Node.js, Remotion with `@remotion/three`, Python 3, ffmpeg, considerable disk space (upstream warns about ~1.3 GB bundled public assets) and rendering time. Code/docs MIT; reference frames are for study only and may not be republished. Review instructions/assets and rights before using | Cataloged; not installed, executed or security-audited |
+
+### Creative production routing update
+
+- **Illustrated educational/history shorts:** Consider Claude Animated Shorts for repeatable code-rendered storytelling, camera motion and QA; adapt to the chosen agent runtime and verify third-party reference usage rights.
+- **Photorealistic cinematic absurdism (Medieval Airport):** This repo's cartoon art direction conflicts with the established photorealistic 35mm look. Reuse concepts like shot planning, procedural camera animation, audio mixing and frame QA only when valuable; do not default to its visual template.
+- **Distinguish from OpenShorts:** Claude Animated Shorts *creates* stylized animated stories from code; OpenShorts mainly *repurposes* existing longer videos into social clips. Neither is installed merely because it is cataloged.
