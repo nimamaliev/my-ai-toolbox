@@ -147,3 +147,13 @@ These five repositories have been reviewed at the README/metadata level, not sec
 - **Illustrated educational/history shorts:** Consider Claude Animated Shorts for repeatable code-rendered storytelling, camera motion and QA; adapt to the chosen agent runtime and verify third-party reference usage rights.
 - **Photorealistic cinematic absurdism (Medieval Airport):** This repo's cartoon art direction conflicts with the established photorealistic 35mm look. Reuse concepts like shot planning, procedural camera animation, audio mixing and frame QA only when valuable; do not default to its visual template.
 - **Distinguish from OpenShorts:** Claude Animated Shorts *creates* stylized animated stories from code; OpenShorts mainly *repurposes* existing longer videos into social clips. Neither is installed merely because it is cataloged.
+
+
+### Creator tutorial linked to Claude Animated Shorts — 2026-11-15
+
+- Video: https://www.youtube.com/watch?v=OtbLL6OBNE4 — *How to Make Viral Animated Shorts Using Claude (Full Workflow)*, published by Mr omi (2026-10-31).
+- Verification scope: reviewed the publicly available video description and chapter outline plus the repository README and `SKILL.md`; **full video playback/transcript was not independently reviewed**. Do not represent these notes as a complete frame-by-frame viewing.
+- Described workflow: analyze 20 reference shorts frame by frame at 30 fps, extract a style bible and concise hook/story structure; select an original historically grounded story (*The Bridge That Fell for a Song*); construct the town, characters and cameras with three.js/Remotion; diagnose an underwhelming first draft; assign focused reviews for line treatment, lens blur, camera motion and shadow color; package the refined process as `cartoon-3d-short`.
+- Transferable lessons: study craft patterns rather than copy reference assets; separate story/hook, visual language, camera behavior and sound; render representative tests before full production; compare actual frames and motion against written acceptance criteria; fix named visual defects with evidence; review merged edits for continuity and timing.
+- For Medieval Airport: apply the *measurement and iteration loop* to photorealistic generated scenes (character/armor continuity, shot action legibility, fisheye lens consistency, stable backgrounds and restrained motion), **not** the cartoon visual template. Do not treat observed patterns as a guarantee of virality.
+- If the user later approves skill installation/adaptation for Codex, audit its instructions, Claude-specific commands, licensing of reference frames, dependencies and disk requirements first. No installation or reference-media download is authorized merely by linking the tutorial.
